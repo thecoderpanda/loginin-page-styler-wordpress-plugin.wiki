@@ -1,1 +1,1 @@
-Welcome to the loginin-page-styler-wordpress-plugin wiki!
+Find common Answers to your common questions related to the Simple Login Styler WordPress Plugin.
